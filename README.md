@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://arvind-works.netlify.app/"><img src="./assets/icon-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://arvind-works.netlify.app/Gallery.html"><img src="./assets/icon-archive.svg" alt="Visual Archive" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/arvindvadivelu"><img src="./assets/icon-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;&nbsp;
-  <a href="mailto:varvind2004@gmail.com"><img src="./assets/icon-email.svg" alt="Email" height="36" /></a>
+  <a href="https://arvind-works.netlify.app/"><img src="./assets/icon-portfolio.svg" alt="Portfolio" height="46" /></a>&nbsp;&nbsp;
+  <a href="https://arvind-works.netlify.app/Gallery.html"><img src="./assets/icon-archive.svg" alt="Visual Archive" height="46" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arvindvadivelu"><img src="./assets/icon-linkedin.svg" alt="LinkedIn" height="46" /></a>&nbsp;&nbsp;
+  <a href="mailto:varvind2004@gmail.com"><img src="./assets/icon-email.svg" alt="Email" height="46" /></a>
 </p>
 
 <br />

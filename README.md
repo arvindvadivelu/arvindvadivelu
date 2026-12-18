@@ -80,13 +80,13 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/Cognizant_Intern.jpg" alt="Cognizant Technology Solutions" width="100%" /><br /><br />
+      <img src="./assets/Cognizant_Intern.webp" alt="Cognizant Technology Solutions" width="100%" /><br /><br />
       <strong>Cognizant Technology Solutions</strong><br />
       <sub>Programmer Analyst Trainee &middot; Mar 2026 &ndash; Jun 2026</sub><br />
       <sub><code>Python</code> &middot; <code>PySpark</code> &middot; <code>SQL</code> &middot; <code>AWS</code> &middot; <code>SDLC</code></sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/Vcodez.jpeg" alt="VCodez Private Limited" width="100%" /><br /><br />
+      <img src="./assets/Vcodez.webp" alt="VCodez Private Limited" width="100%" /><br /><br />
       <strong>VCodez Private Limited</strong><br />
       <sub>ML Engineer Intern &middot; Jun 2025 &ndash; Aug 2025</sub><br />
       <sub><code>Python</code> &middot; <code>Flask</code> &middot; <code>Streamlit</code> &middot; <code>ML</code> &middot; <code>SQL</code></sub>
@@ -94,13 +94,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/leiten_intern.jpg" alt="Leiten Technologies" width="100%" /><br /><br />
+      <img src="./assets/leiten_intern.webp" alt="Leiten Technologies" width="100%" /><br /><br />
       <strong>Leiten Technologies</strong><br />
       <sub>Full Stack Developer Intern &middot; Jun 2025 &ndash; Jul 2025</sub><br />
       <sub><code>React</code> &middot; <code>.NET</code> &middot; <code>SQL</code> &middot; <code>Postman API</code></sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/tata_intern.jpg" alt="Tata Communications Ltd." width="100%" /><br /><br />
+      <img src="./assets/tata_intern.webp" alt="Tata Communications Ltd." width="100%" /><br /><br />
       <strong>Tata Communications Ltd.</strong><br />
       <sub>Software Engineer Intern &middot; Dec 2024 &ndash; Jan 2025</sub><br />
       <sub><code>Angular</code> &middot; <code>Spring Boot</code> &middot; <code>Jenkins</code> &middot; <code>AWS</code> &middot; <code>MongoDB</code></sub>
@@ -123,12 +123,12 @@
       <sub>Predictive Caching for PIB Articles &middot; Feb 2026</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./assets/cognebula-25.JPG" alt="COGNEBULA 25" width="100%" /><br /><br />
+      <img src="./assets/cognebula-25.webp" alt="COGNEBULA 25" width="100%" /><br /><br />
       <strong>1st Prize &middot; COGNEBULA '25</strong><br />
       <sub>Prompt Craft Winner &middot; Feb 2025</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./assets/iic-2025.jpg" alt="IIC Regional Meet 2025" width="100%" /><br /><br />
+      <img src="./assets/iic-2025.webp" alt="IIC Regional Meet 2025" width="100%" /><br /><br />
       <strong>IIC Regional Meet 2025</strong><br />
       <sub>Volunteer Leadership &middot; MoE &amp; AICTE &middot; Nov 2025</sub>
     </td>

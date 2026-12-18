@@ -9,8 +9,8 @@
       <stop offset="100%" stop-color="#818cf8" stop-opacity="0.12"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="186.5" height="44.5" rx="10" fill="url(#bg)" stroke="#272830" stroke-width="1.2"/>
-  <rect x="1.5" y="1.5" width="185" height="43" rx="9.25" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="186.5" height="44.5" rx="15" fill="url(#bg)" stroke="#272830" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="185" height="43" rx="14.25" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
   <rect x="9" y="9" width="28" height="28" rx="7" fill="url(#iconBg)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="0.9"/>
   <g transform="translate(15, 15)" stroke="#7dd3fc" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="8" cy="8" r="6"/>

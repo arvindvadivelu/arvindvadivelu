@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" fill="none">
-  <rect width="880" height="390" rx="14" fill="#0d0e11" stroke="#26272b" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="878.5" height="388.5" rx="20" fill="#0d0e11" stroke="#26272b" stroke-width="1.5"/>
 
   <!-- Window bar (fades in at 1.4s) -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.5s" fill="freeze" />
-    <rect x="0.75" y="0.75" width="878.5" height="36" rx="13.25" fill="#141519"/>
-    <rect x="0.75" y="24" width="878.5" height="13" fill="#141519"/>
+    <rect x="1.5" y="1.5" width="877" height="36" rx="19" fill="#141519"/>
+    <rect x="1.5" y="24" width="877" height="13" fill="#141519"/>
     <line x1="0" y1="37" x2="880" y2="37" stroke="#232429" stroke-width="1"/>
     <circle cx="22" cy="18.5" r="5.5" fill="#3a3b40"/>
     <circle cx="40" cy="18.5" r="5.5" fill="#3a3b40"/>

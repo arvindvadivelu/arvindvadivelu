@@ -15,8 +15,10 @@
   <sub>FEATURED RELEASE</sub>
   <h2>FounderOS</h2>
   <p>
-    Local-first, autonomous AI operating system for solo founders and high-velocity startups.<br />
-    <a href="https://github.com/arvindvadivelu/FounderOS.git"><strong>Explore Repository &rsaquo;</strong></a>
+    Local-first, autonomous AI operating system for solo founders and high-velocity startups.
+  </p>
+  <p>
+    <a href="https://github.com/arvindvadivelu/FounderOS.git"><img src="./assets/btn-founderos.svg" alt="View FounderOS on GitHub" height="46" /></a>
   </p>
   <img src="./assets/Founder-OS-Promo.webp" alt="FounderOS Demo" width="100%" />
 </div>
@@ -28,6 +30,9 @@
   <h2>Outcome-Indexed-AI-Spend-Router</h2>
   <p>
     Outcome-indexed LLM gateway optimizing AI spend, latency, and conversions with TypeScript, Python, and Next.js.
+  </p>
+  <p>
+    <a href="https://github.com/arvindvadivelu/Outcome-Indexed-AI-Spend-Router"><img src="./assets/btn-outcome-router.svg" alt="View Outcome-Indexed-AI-Spend-Router on GitHub" height="46" /></a>
   </p>
   <img src="./assets/Outcome-Router-SaaS-Explainer.webp" alt="Outcome-Indexed-AI-Spend-Router Demo" width="100%" />
 </div>
@@ -45,19 +50,22 @@
       <img src="./assets/FarmIQ-Video.webp" alt="FarmIQ Demo" width="100%" /><br /><br />
       <strong>FarmIQ</strong><br />
       <sub>AI agriculture intelligence (SIH 2024)</sub><br />
-      <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/FarmIQ-Official.git">Repo &rsaquo;</a></sub>
+      <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a></sub><br /><br />
+      <a href="https://github.com/arvindvadivelu/FarmIQ"><img src="./assets/btn-farmiq.svg" alt="View FarmIQ on GitHub" height="42" /></a>
     </td>
     <td width="33%" valign="top" align="center">
       <img src="./assets/Carscrubz-VIDEO.webp" alt="CarScrubz Demo" width="100%" /><br /><br />
       <strong>CarScrubz</strong><br />
       <sub>Responsive detailing &amp; booking UI</sub><br />
-      <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/Carscrubz-Website.git">Repo &rsaquo;</a></sub>
+      <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a></sub><br /><br />
+      <a href="https://github.com/arvindvadivelu/Carscrubz"><img src="./assets/btn-carscrubz.svg" alt="View CarScrubz on GitHub" height="42" /></a>
     </td>
     <td width="33%" valign="top" align="center">
       <img src="./assets/BMW-VIDEO.webp" alt="BMW M3 CS Demo" width="100%" /><br /><br />
       <strong>BMW M3 CS</strong><br />
       <sub>Zero-dependency automotive showcase</sub><br />
-      <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git">Repo &rsaquo;</a></sub>
+      <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a></sub><br /><br />
+      <a href="https://github.com/arvindvadivelu/BMW-M3-CS"><img src="./assets/btn-bmw.svg" alt="View BMW M3 CS on GitHub" height="42" /></a>
     </td>
   </tr>
 </table>

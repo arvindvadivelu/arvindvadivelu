@@ -160,9 +160,7 @@
 ---
 
 <p align="center">
-  <sub>
-    Chennai, Tamil Nadu, India &nbsp;&middot;&nbsp;
-    <a href="tel:+918778148321">+91 8778148321</a> &nbsp;&middot;&nbsp;
-    <a href="mailto:varvind2004@gmail.com">varvind2004@gmail.com</a>
-  </sub>
+  Chennai, Tamil Nadu, India &nbsp;&middot;&nbsp;
+  <a href="tel:+918778148321">+91 8778148321</a> &nbsp;&middot;&nbsp;
+  <a href="mailto:varvind2004@gmail.com">varvind2004@gmail.com</a>
 </p>

@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./github-hero.svg" alt="Arvind Vadivelu" width="100%" />
+  <img src="./assets/github-hero.svg" alt="Arvind Vadivelu" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://arvind-works.netlify.app/"><img src="./icon-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://arvind-works.netlify.app/Gallery.html"><img src="./icon-archive.svg" alt="Visual Archive" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/arvindvadivelu"><img src="./icon-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;&nbsp;
-  <a href="mailto:varvind2004@gmail.com"><img src="./icon-email.svg" alt="Email" height="36" /></a>
+  <a href="https://arvind-works.netlify.app/"><img src="./assets/icon-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;&nbsp;
+  <a href="https://arvind-works.netlify.app/Gallery.html"><img src="./assets/icon-archive.svg" alt="Visual Archive" height="36" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arvindvadivelu"><img src="./assets/icon-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;&nbsp;
+  <a href="mailto:varvind2004@gmail.com"><img src="./assets/icon-email.svg" alt="Email" height="36" /></a>
 </p>
 
 <br />
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="./Founder-OS-Promo.webp" alt="FounderOS Demo" width="100%" />
+  <img src="./assets/Founder-OS-Promo.webp" alt="FounderOS Demo" width="100%" />
 </p>
 
 <br />
@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <img src="./Outcome-Router-SaaS-Explainer.webp" alt="Outcome-Indexed-AI-Spend-Router Demo" width="100%" />
+  <img src="./assets/Outcome-Router-SaaS-Explainer.webp" alt="Outcome-Indexed-AI-Spend-Router Demo" width="100%" />
 </p>
 
 <br />
@@ -58,19 +58,19 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <img src="./FarmIQ-Video.webp" alt="FarmIQ Demo" width="100%" /><br />
+      <img src="./assets/FarmIQ-Video.webp" alt="FarmIQ Demo" width="100%" /><br />
       <strong>FarmIQ</strong><br />
       <sub>AI agriculture intelligence (SIH 2024).</sub><br />
       <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/FarmIQ-Official.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./Carscrubz-VIDEO.webp" alt="CarScrubz Demo" width="100%" /><br />
+      <img src="./assets/Carscrubz-VIDEO.webp" alt="CarScrubz Demo" width="100%" /><br />
       <strong>CarScrubz</strong><br />
       <sub>Responsive detailing &amp; booking UI.</sub><br />
       <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/Carscrubz-Website.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./BMW-VIDEO.webp" alt="BMW M3 CS Demo" width="100%" /><br />
+      <img src="./assets/BMW-VIDEO.webp" alt="BMW M3 CS Demo" width="100%" /><br />
       <strong>BMW M3 CS</strong><br />
       <sub>Zero-dependency automotive showcase.</sub><br />
       <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git">Repo &rsaquo;</a></sub>
@@ -94,13 +94,13 @@
 <table align="center">
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./Cognizant_Intern.jpg" alt="Cognizant" width="420" height="250" /><br />
+      <img src="./assets/Cognizant_Intern.jpg" alt="Cognizant" width="420" height="250" /><br />
       <strong>Cognizant Technology Solutions</strong><br />
       <sub>Programmer Analyst Trainee &middot; Mar 2026 &ndash; Jun 2026</sub><br />
       <sub>Python &middot; PySpark &middot; SQL &middot; AWS &middot; SDLC</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./Vcodez.jpeg" alt="VCodez" width="420" height="250" /><br />
+      <img src="./assets/Vcodez.jpeg" alt="VCodez" width="420" height="250" /><br />
       <strong>VCodez Private Limited</strong><br />
       <sub>ML Engineer Intern &middot; Jun 2025 &ndash; Aug 2025</sub><br />
       <sub>Python &middot; Flask &middot; Streamlit &middot; Machine Learning &middot; SQL</sub>
@@ -108,13 +108,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./leiten_intern.jpg" alt="Leiten Technologies" width="420" height="250" /><br />
+      <img src="./assets/leiten_intern.jpg" alt="Leiten Technologies" width="420" height="250" /><br />
       <strong>Leiten Technologies</strong><br />
       <sub>Full Stack Developer Intern &middot; Jun 2025 &ndash; Jul 2025</sub><br />
       <sub>React &middot; .NET &middot; SQL &middot; Postman API</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./tata_intern.jpg" alt="Tata Communications" width="420" height="250" /><br />
+      <img src="./assets/tata_intern.jpg" alt="Tata Communications" width="420" height="250" /><br />
       <strong>Tata Communications Ltd.</strong><br />
       <sub>Software Engineer Intern &middot; Dec 2024 &ndash; Jan 2025</sub><br />
       <sub>Angular &middot; Spring Boot &middot; Jenkins &middot; AWS &middot; MongoDB</sub>
@@ -138,17 +138,17 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <img src="./icci-2026.png" alt="IEEE ICCI 2026" width="100%" /><br />
+      <img src="./assets/icci-2026.png" alt="IEEE ICCI 2026" width="100%" /><br />
       <strong>IEEE ICCI 2026</strong><br />
       <sub>Predictive Caching for PIB Articles &middot; Feb 2026</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./cognebula-25.JPG" alt="COGNEBULA 25" width="100%" /><br />
+      <img src="./assets/cognebula-25.JPG" alt="COGNEBULA 25" width="100%" /><br />
       <strong>1st Prize &middot; COGNEBULA '25</strong><br />
       <sub>Prompt Craft Winner &middot; Feb 2025</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./iic-2025.jpg" alt="IIC Regional Meet 2025" width="100%" /><br />
+      <img src="./assets/iic-2025.jpg" alt="IIC Regional Meet 2025" width="100%" /><br />
       <strong>IIC Regional Meet 2025</strong><br />
       <sub>Volunteer Leadership &middot; MoE &amp; AICTE &middot; Nov 2025</sub>
     </td>

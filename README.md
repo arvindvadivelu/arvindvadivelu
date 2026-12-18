@@ -1,8 +1,3 @@
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
-  body, table, p, h1, h2, h3, h4, sub, a { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
-</style>
-
 <p align="center">
   <img src="./github-hero.svg" alt="Arvind Vadivelu" width="100%" />
 </p>
@@ -30,7 +25,7 @@
 </p>
 
 <p align="center">
-  <video src="./Founder%20OS%20Promo.mp4" controls muted loop playsinline width="100%"></video>
+  <img src="./Founder-OS-Promo.webp" alt="FounderOS Demo" width="100%" />
 </p>
 
 <br />
@@ -44,7 +39,7 @@
 </p>
 
 <p align="center">
-  <video src="./Outcome-Router-SaaS-Explainer-4K.mp4" controls muted loop playsinline width="100%"></video>
+  <img src="./Outcome-Router-SaaS-Explainer.webp" alt="Outcome-Indexed-AI-Spend-Router Demo" width="100%" />
 </p>
 
 <br />
@@ -63,19 +58,19 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <video src="./FarmIQ-Video.mp4" controls muted loop playsinline width="100%"></video><br />
+      <img src="./FarmIQ-Video.webp" alt="FarmIQ Demo" width="100%" /><br />
       <strong>FarmIQ</strong><br />
       <sub>AI agriculture intelligence (SIH 2024).</sub><br />
       <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/FarmIQ-Official.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <video src="./Carscrubz-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
+      <img src="./Carscrubz-VIDEO.webp" alt="CarScrubz Demo" width="100%" /><br />
       <strong>CarScrubz</strong><br />
       <sub>Responsive detailing &amp; booking UI.</sub><br />
       <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/Carscrubz-Website.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <video src="./BMW-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
+      <img src="./BMW-VIDEO.webp" alt="BMW M3 CS Demo" width="100%" /><br />
       <strong>BMW M3 CS</strong><br />
       <sub>Zero-dependency automotive showcase.</sub><br />
       <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git">Repo &rsaquo;</a></sub>
